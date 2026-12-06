@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Lunique | Yakında Hizmetinizdeyiz</title>
+  <meta name="description" content="Lunique Development | Projects | Investment. Yakında hizmetinizdeyiz.">
+  <meta name="theme-color" content="#060d1f">
+  <meta property="og:title" content="Lunique">
+  <meta property="og:description" content="Development | Projects | Investment. Yakında hizmetinizdeyiz.">
+  <meta property="og:type" content="website">
+  <style>
+    :root { color-scheme: dark; --navy: #060d1f; }
+    html, body { margin: 0; height: 100%; background: var(--navy); overflow: hidden; }
+    picture, img {
+      position: fixed; inset: 0;
+      width: 100%; height: 100%;
+      display: block;
+    }
+    img {
+      object-fit: cover; object-position: center;
+      opacity: 0;
+      animation: reveal 1.2s ease-out .1s forwards;
+    }
+    @keyframes reveal { to { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) {
+      img { animation: none; opacity: 1; }
+    }
+  </style>
+</head>
+<body>
+  <picture>
+    <!-- Dikey ekranlar (telefon): dikey görsel -->
+    <source media="(max-aspect-ratio: 1/1)" srcset="lunique-mobil.png">
+    <!-- Yatay ekranlar (bilgisayar): yatay görsel -->
+    <img src="lunique.png" alt="Lunique: Development, Projects, Investment. Yakında hizmetinizdeyiz.">
+  </picture>
+</body>
+</html>
